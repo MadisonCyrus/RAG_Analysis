@@ -1,0 +1,25 @@
+{
+  "dataset": "allenai/qasper",
+  "split": "validation",
+  "max_papers": 30,
+  "max_questions_per_paper": 10,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 5,
+  "chunk_size": 200,
+  "overlap": 40,
+  "strategies": [
+    "paragraph",
+    "fixed_size",
+    "section_aware"
+  ],
+  "stage1_common_questions": 81,
+  "retrieval_methods": [
+    "dense",
+    "bm25",
+    "hybrid"
+  ],
+  "rrf_k": 60,
+  "candidate_pool": 50,
+  "bm25": "rank_bm25.BM25Okapi (default k1/b), stopwords removed",
+  "common_questions_evaluated": 81
+}

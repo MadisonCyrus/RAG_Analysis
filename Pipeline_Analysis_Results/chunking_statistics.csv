@@ -1,0 +1,4 @@
+strategy,num_chunks,mean_words,median_words,max_words
+paragraph,1454,70.24071526822559,63.0,345
+fixed_size,1473,69.85064494229464,63.0,200
+section_aware,782,147.9923273657289,177.5,200

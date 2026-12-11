@@ -1,0 +1,2 @@
+question,paper,relevant_chunks_in_paper,ever_in_top20,evidence_start
+What is MSD prediction?,Copenhagen at CoNLL--SIGMORPHON 2018: Multilingual Inflectio,1,True,"There are two tracks of Task 2 of CoNLL–SIGMORPHON 2018: in Track 1 the context is given in terms of word forms, lemmas and morphosyntactic descriptio"

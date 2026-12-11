@@ -1,0 +1,16 @@
+{
+  "dataset": "allenai/qasper",
+  "split": "validation",
+  "max_papers": 30,
+  "max_questions_per_paper": 10,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "top_k": 5,
+  "chunk_size": 200,
+  "overlap": 40,
+  "strategies": [
+    "paragraph",
+    "fixed_size",
+    "section_aware"
+  ],
+  "stage1_common_questions": 81
+}

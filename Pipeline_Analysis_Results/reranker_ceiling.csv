@@ -1,0 +1,10 @@
+strategy,retrieval,in_top20,max_recall_at_5
+fixed_size,bm25,0.84,0.719
+fixed_size,dense,0.889,0.765
+fixed_size,hybrid,0.926,0.79
+paragraph,bm25,0.84,0.724
+paragraph,dense,0.889,0.785
+paragraph,hybrid,0.938,0.817
+section_aware,bm25,0.938,0.887
+section_aware,dense,0.963,0.919
+section_aware,hybrid,0.963,0.923
