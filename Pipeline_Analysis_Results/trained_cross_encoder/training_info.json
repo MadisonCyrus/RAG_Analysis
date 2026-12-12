@@ -1,0 +1,24 @@
+{
+  "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "chunkers": [
+    "paragraph",
+    "fixed_size",
+    "section_aware"
+  ],
+  "n_hard_negatives": 3,
+  "n_random_negatives": 2,
+  "epochs": 2,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "warmup_fraction": 0.1,
+  "max_length": 512,
+  "loss": "BinaryCrossEntropyLoss",
+  "model_selection": "best epoch by dev loss",
+  "seed": 42,
+  "warmup_steps": 329,
+  "train_pairs": 26370,
+  "dev_pairs": 3011,
+  "positive_rate": 0.2025407660219947,
+  "best_checkpoint": "ce_ft_runs/checkpoint-1649",
+  "trained_at": "2026-12-09T15:43:27+00:00"
+}
